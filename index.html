@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє резюме</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        
+        <h1>Левкут Володимир Андрійович</h1>
+        <p>Студент та початківець у сфері веброзробки</p>
+    </header>
+
+    <main>
+    <button id="themeToggle">Увімкнути нічну тему</button>
+
+<section  id="element_id">
+    <h2 class="title_class">Освіта</h2>
+
+    <p><strong>Інститут:</strong> ІКТА</p>
+    <p><strong>Кафедра:</strong> Інститут комп'ютерних технологій, автоматики та метрології</p>
+    <p><strong>Академічна група:</strong> КБ-208</p>
+
+</section>
+
+        <section id="element_id">
+            <h2 class="title_class">Досвід роботи</h2>
+            <p>Маю початковий досвід роботи з такими технологіями:</p>
+
+            <ul>
+                <li>HTML</li>
+                <li>Python</li>
+                <li>C#</li>
+                <li>Git</li>
+                <li>Visual Studio Code</li>
+            </ul>
+        </section>
+
+        <section id="element_id">
+            <h2 class="title_class">Навички</h2>
+            <ul>
+                <li>Основи програмування</li>
+                <li>Робота з базами даних</li>
+                <li>Основи веброзробки</li>
+                <li>Робота з Git</li>
+            </ul>
+        </section>
+        
+        <section id="element_id">
+            <h2 class="title_class">Відгуки роботодавців</h2>
+            
+            <div class="reviews_container" id="reviews">
+
+            </div>
+        </section>
+    
+        <section id="element_id">
+            <h2 class="title_class">Контакти</h2>
+            <p>
+                GitHub:
+                <a class="link_class"href="https://github.com/jem228">Мій GitHub</a>
+            </p>
+        </section>
+
+        <!-- Модальне вікно зворотного зв'язку -->
+<div class="modal" id="contactModal">
+    <div class="modal_content">
+
+        <h2 class="title_class">Зворотний зв'язок</h2>
+
+        <form action="https://formspree.io/f/xwllrdvv" method="POST">
+
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Номер телефону:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="message">Повідомлення:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Надіслати</button>
+
+        </form>
+
+        <button type="button" id="closeModal">Закрити</button>
+
+    </div>
+</div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Моє резюме</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
