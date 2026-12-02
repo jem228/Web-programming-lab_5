@@ -14,7 +14,7 @@ header{
     justify-content: center;
     align-items: center;
 
-    background-color: #2948ac;
+    background-color: #196a5b;
     color: white;
     padding: 30px 20px;
     margin-bottom: 20px;
@@ -41,16 +41,16 @@ section{
     justify-content: center;
     align-items: center;
 
-    color: #2948ac;
+    color: #196a5b;
 }
 
 a[href]{
-    color: #4d76ff;
+    color: #196a5b;
     text-decoration: none;
 }
 
 #element_id{
-    border-top: 5px solid #4d76ff;
+    border-top: 5px solid #196a5b;
 }
 
 footer{
@@ -168,13 +168,13 @@ footer{
 /*лаб4 чвстина 1 зав 4*/
 #themeToggle {
     background-color: white;
-    color: #2948ac;
-    border: 1px solid #2948ac;
+    color: #196a5b;
+    border: 1px solid #196a5b;
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
     margin-bottom: 20px;
-    border-top: 5px solid #4d76ff;
+    border-top: 5px solid #196a5b;
     
 }
 
@@ -183,7 +183,7 @@ body.dark-mode #themeToggle {
     background-color: #292929;
     color: white;
     border: 1px solid #555;
-    border-top: 5px solid #4d76ff;
+    border-top: 5px solid #196a5b;
 }
 
 body.dark-mode {
@@ -192,7 +192,7 @@ body.dark-mode {
 }
 
 body.dark-mode .title_class {
-    color: #8ba8ff;
+    color: #196a5b;
 }
 
 body.dark-mode header {
@@ -207,7 +207,7 @@ body.dark-mode section {
 }
 
 body.dark-mode a[href] {
-    color: #8ba8ff;
+    color: #196a5b;
 }
 
 body.dark-mode footer {
